@@ -9,7 +9,7 @@ If you are testing, please enter your test setup here, just so that we know on w
 
 ## Setup
 
-For details see the [setup instructions](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/Setup-Instructions)
+For details on installing AndroidAPS on your phone see the [setup instructions](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/Setup-Instructions)
 
 ## Known 'major' issues and workarounds
 
