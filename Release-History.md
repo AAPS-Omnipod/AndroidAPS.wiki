@@ -1,8 +1,8 @@
 # Release history for test versions
 
-0.4 (current version)
+**0.4 (current version)**
 
-[0.3](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.3)
+**[0.3](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.3)**
 
 * AndroidAPS Version: 2.6
 * Fixed #100: Tbr is set to 0 by either internal driver or by user but in pod history when refreshed immediately after tbr is set, it shows other values
@@ -18,7 +18,7 @@
 * Added logging to debug problem with #102
 * Added setting to disable Timezone/DST time switch (enabled by default)
 
-[0.2](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.2)
+**[0.2](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.2)**
 
 * Fixed #28: Field "serial number of pump" in RL stats tab has no value
 * Fixed #58: New version available notification frequently pops up
@@ -34,6 +34,6 @@
 * Added logging for #55: Lot of (incorrect) Time and/or Timezone changed notification
 * Added logging to identify some common user mistakes and help debugging
 
-[0.1](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1)
+**[0.1](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.1)**
 
 * First test version
