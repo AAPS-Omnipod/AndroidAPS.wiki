@@ -8,6 +8,10 @@ The current version is 0.4 (based on AAPS 2.7), which can be found here: https:/
 
 If you are testing, please enter your test setup here, just so that we know on what its being tested... https://docs.google.com/spreadsheets/d/1eNtXAWwrdVtDvsvXaR_72wgT9ICjZPNEBq8DbitCv_4/edit#gid=0
 
+## Setup
+
+For details see the [setup instructions](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/Setup-Instructions)
+
 ## Known 'major' issues and workarounds
 
 There are a few issues that we consider major issues. Please review these issues and corresponding workarounds below. There is no need to report these as we are obviously aware of them. We will look into fixing them properly in future test versions. **If you find any other issue, please review all open Github issues before reporting, as there are a few smaller issues that are not in the list below.**
@@ -19,3 +23,4 @@ There are a few issues that we consider major issues. Please review these issues
 * In the Init pod and Deactivate pod dialogs, it is possible to swipe to navigate trough the steps. **You should not do this. You could fault your pod if you do. Only use the buttons to navigate.**
 
 * Sometimes AAPS will lose connection to the RileyLink, although the connection indication light on your RileyLink could still be green. You will receive a Pump unreachable warning when this happens (after half an hour). To reconnect, please forcefully close the application through the Android settings or reboot your phone.
+
