@@ -1,6 +1,8 @@
 
 **0.4 (current version)**
 
+_This version can be build from the omnipod_eros_dev branch_
+
 * AndroidAPS Version: 2.7.0
 * Major changes and redo for better integration with AndroidAPS
 * UI/UX improvements in Omnipod UI
