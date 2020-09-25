@@ -2,6 +2,21 @@
 
 **0.4 (current version)**
 
+* AndroidAPS Version: 2.7.0
+* Major changes and redo for better integration with AndroidAPS
+* UI/UX improvements in Omnipod UI
+* Improved error handling and user notifications
+* Alerts when pump is suspended & add button to resume delivery
+* Optional & configurable Pod alerts
+* Option to gradually increase volume for local alerts
+* Suspend/resume delivery buttons in Omnipod tab
+* Hide Battery change button
+* Show TIR range
+* Configurable Low Reservoir Alert & Expiration Advisory Alert
+* More reliable info in the Omnipod tab
+* Show correct constraint in loop plugin
+* Fixed several problems
+
 **[0.3](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.3)**
 
 * AndroidAPS Version: 2.6
