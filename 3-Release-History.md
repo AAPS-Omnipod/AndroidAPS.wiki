@@ -1,4 +1,3 @@
-# Release history for test versions
 
 **0.4 (current version)**
 
