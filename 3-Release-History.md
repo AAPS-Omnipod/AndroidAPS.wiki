@@ -3,20 +3,40 @@
 
 _This version can be build from the **omnipod_eros_dev branch**_
 
-* AndroidAPS Version: 2.7.0
-* Major changes and redo for better integration with AndroidAPS
-* UI/UX improvements in Omnipod UI
-* Improved error handling and user notifications
-* Alerts when pump is suspended & add button to resume delivery
-* Optional & configurable Pod alerts
-* Option to gradually increase volume for local alerts
-* Suspend/resume delivery buttons in Omnipod tab
-* Hide Battery change button
-* Show TIR range
-* Configurable Low Reservoir Alert & Expiration Advisory Alert
-* More reliable info in the Omnipod tab
-* Show correct constraint in loop plugin
-* Fixed several problems
+Note: this release is not backwards compatible with previous releases! Make sure to deactivate your current Pod before exporting your settings and upgrading to 0.4.
+
+- Merged AAPS 2.7.0
+- Several pairing and communication improvements based on the latest OpenOmni insights
+- Several UI/UX improvements
+- Several improvements on accuracy of displayed Pod stats and RL connection status
+- Added optional protection to Pod Management screen
+- Made expiration advisory alert & low reservoir alert optional and configurable
+- Organized Omnipod Plugin preferences
+- Added option to suspend Pod
+- Improved Setup Wizard for Omnipod (allow to continue Wizard when a RileyLink connection has been established)
+- Fixed and improved Local Alerts
+- Lots and lots of under the hood improvements
+- Fixed #172: Indescriptive error message when trying to insert cannula without an active basal profile
+- Fixed #163: Insulin delivery through bolus wizard (including timeshift) incorrectly registered by AAPS
+- Fixed #160: When the Pod is suspended, there is no option to resume delivery
+- Fixed #157: AAPS shows basal is still being delivered when no Pod is active
+- Fixed #149: Bolus treatment is added after bolus completed
+- Fixed #141: Omnipod tab is too far to the right
+- Fixed #135: Rotating display in Pod activation / deactivation crashes the app
+- Fixed #134: Update Pod Mgmt buttons when RL status changes 
+- Fixed #133: "No active Pod" notification doesn't automatically disappear after pairing a new Pod
+- Fixed #127: Pressing cancel bolus button does not cancel the bolus
+- Fixed #126: Omnipod_eros_dev 0.4: Pod address lost and "Communication failed: the Pod is in a wrong state"
+- Fixed #119: Profile change during TBR causes undesired insulin delivery
+- Fixed #112: Unable to Init Pod
+- Fixed #111: Unable to communicate - pod is in wrong state
+- Fixed #107: New AAPS-Omnipod "ACTION" tab does not allow resetting "Insuline age" and "Canula age"
+- Fixed #91: Pump suspended - can not resume?
+- Fixed #74: Bolus duration calculation does not take basal into account
+- Fixed #60 (presumably): Priming a pod sometimes fails
+- Fixed #53: Swiping in Pod dialogs
+... And probably other things that we forgot or didn't create issues for :-)
+
 
 **[0.3](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.3)** (test version)
 
