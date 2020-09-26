@@ -1,0 +1,58 @@
+**You may consider updating from test version 0.3 to test version 0.4**
+***
+Currently 0.4 is still "under development" official but release as AndroidAPS-Ominopd 2.7-0.4 is expected real soon now. Latest commits on the omnipod_eros_dev branch are now being  tested by some of the more experienced testers. First test result show 0.4 being very stable with no issues.
+
+If you feel up to it, please build and update to the latest commit for version 0.4 now.
+Please help: we need thorough testing as much as possible to prepare for release so we encourage you all to update and test.
+
+> **_Note that upgrading from version 0.3 to version 0.4 is not supported!_**
+>
+> **_You need to deactivate any active Pod and uninstall version 0.3 before installing version 0.4._**
+>
+> **_See "Preparations for installation" below._**
+***
+
+## Building the .APK:
+For details setting up Android Studio and building see [Building the APK — AndroidAPS 2.7 documentation](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html)
+
+### You will need to update Android Studio to version 4.0.
+Best to re-clone form GitHub to a new directory from https://github.com/AAPS-Omnipod/AndroidAPS.git:
+* Open a new project and select "Get from vesrion control".
+* Select "Git",  enter the cloning url and a new empty destionation directory
+### Getting the latest commit:
+* Open Android Studio 
+* Make sure you select the omnipod_eros_dev branch (lower right on the AS window)
+* From the AS menu, select "View->Tools Windows->version control".
+* On the version control window (lower-left) select "Log" and verify you are seeing the latest commits.
+
+### Updating for new commits from GutHub:
+* Select VCS->Git->Pull to get the latest commit sources.
+* Wait for Gradle to sync, then select Build->Rebuild Project.
+
+### Build:
+* Select "Build->Rebuild Project".
+
+Build should be successful without errors (warnings can be ignored safely)
+
+*  Select "Generate Signed Bundle / APK" to build your new .APK installer file
+
+***
+
+## Preparations for installation:
+* De-activate your Pod. You can not take an active Pod from 0.3 to 0.4.
+* Export your settings and store a copy of it in a save place.
+* Uninstall version 0.3 and restart your phone.
+
+## Installing:
+* Install v0.4
+* You can import your v0.3 settings, taking your objectives and most of your settings. A warning on importing old-format settings, that's ok.
+* Re-create the _engineeringmode file, restart AAPS and select Omnipod as pump.
+* Activate a profile.
+* Check and update AAPS preferences.
+* Check the Pod tab: it should say "No pod active". When in doubt, select "Discard Pod"
+* Export your settings.
+
+Make sure AAPS is receiving sensor data and is connected to Nightscout,
+recheck your phones settings on battery savings for Android APS (they may be undone with uninstalling 0.3).
+
+Activate a new Pod.
