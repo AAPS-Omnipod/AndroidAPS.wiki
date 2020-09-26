@@ -47,6 +47,7 @@ Build should be successful without errors (warnings can be ignored safely)
 * Uninstall version 0.3 and restart your phone.
 
 ## Installing:
+* Export settings and uninstall v0.3, restart the phone.
 * Install v0.4
 * You can import your v0.3 settings, taking your objectives and most of your settings. A warning on importing old-format settings, that's ok.
 * Re-create the _engineering_mode file, restart AAPS and select Omnipod as pump.
