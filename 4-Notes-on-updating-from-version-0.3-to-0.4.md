@@ -56,6 +56,7 @@ Build should be successful without errors (warnings can be ignored safely)
 * Export your settings.
 
 Make sure AAPS is receiving sensor data and is connected to Nightscout,
-recheck your phones settings on battery savings for AndroidAPS (they may be undone with uninstalling 0.3).
+
+Recheck your phones settings on battery savings for AndroidAPS (they may be undone with uninstalling 0.3).
 
 Activate a new Pod.
