@@ -1,10 +1,7 @@
 
 ## Prerequisites
 
-* You will need a 433MHz RileyLink device with the correct firmware, version 2.2 higher. This is the default shipped firmware (if you bought the RL recently) so it should work out-of-the-box.
-* If you are an existing AndroidAPS user, please back up your settings first and restore these once you have installed our test version of AAPS.
-* **Do not pair RileyLink with your phone** through you phone's Bluetooth settings. You should do this in AAPS. If you paired your RL through the phone's Bluetooth settings, then AAPS won't be able to find it.
-* Disable Auto-rotate on your phone
+* You will need a 433MHz RileyLink (RL)
 * Check that you have any BT watchdogs disabled (for AndroidAPS, xDrip+ and any application that uses BT)
 * Disable Power Management for AndroidAPS, for BlueTooth (if your phone has it). If your phone doesn't allow disabling Power Managment, you might have problems running the driver. Please check our compatibility list and get one of supported phones.
 
@@ -23,7 +20,7 @@ When you followed the Setup instructions, you should have an 'Omnipod' tab in AA
 
 You can try the following:
 1. Go to Omnipod Tab, click Refresh.
-2. Restart AndroidAPS through the "..." menu "exit" option.
+2. Restart AndroidAPS through the "..." menu "Exit" option.
 3. Disable Bluetooth, wait 10s and enable it again. This will force reconnecting to RileyLink (won't work on Samsung with 9.x or 10.x Android).
 4. Reset RileyLink (turn off wait 10s and turn on), after you do that do not forget to run "Reset RileyLink Config" action.
 5. Try 4 and 3 together (you don't need to call the action).
