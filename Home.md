@@ -1,6 +1,6 @@
 # AndroidAPS wiki for EROS Omnipod
 
-## Current Development & test version
+## Current development & test version
 
 The current version is 0.4 (based on AAPS 2.7), which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS
 
