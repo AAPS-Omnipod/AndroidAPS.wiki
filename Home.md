@@ -31,5 +31,5 @@ There are a few issues that we consider major issues. Please review these issues
 
 * Sometimes AAPS will lose connection to the RileyLink, although the connection indication light on your RileyLink could still be green. You will receive a Pump unreachable warning when this happens (after half an hour). To reconnect, please forcefully close the application through the Android settings or reboot your phone.
 
-For more also see the technical [FAQ]https://github.com/AAPS-Omnipod/AndroidAPS/wiki/1-FAQ
+For more also see the technical [FAQ wiki page](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/1-FAQ
 
