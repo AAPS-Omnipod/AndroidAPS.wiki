@@ -59,19 +59,19 @@ Make sure your phone stays in Bluetooth reach from RileyLink. Depending on the p
 Make sure you have properly configured battery savings (see above). Your phone may be suspending AAPS services or even Bluetooth causing it to loose connection to RL.
 
 ### AAPS is connected, but can not communicate with the pump.
-TODO: 
-1. Restart AAPS.
-2. Restart Phone.
-3. Reset RL (switch on/off).
+
+1. Restart AAPS by exiting through the "..." menu.
+2. Restart the phone.
+3. Reset RileyLink (by switch on/off).
+Sometimes AAPS says it is connected but is unable to communicate with the pump. When restarting AAPS or the phone does not resolve the problem, in most cases "resetting" your RileyLink by switching off and on the Power restores communication.
 
 ### AAPS is not getting BG values from xDrip.
-TODO:
-* Can be caused by Nightscout issues.
+* This can be caused by Nightscout issues.
 
    * Make sure your Nightscout site is operating as expected.
    * On xDrip+ check the connection to your Nightscout site. Nightscout should display recent BG values.
 
-* You specific phone Brans/model/OS may be having BT issues causing problems to connect both RL and your sensor source.
+* You specific phone Brand/model/OS may be having BT issues causing problems to connect both RL and your sensor source.
   Check if your phone is on the list of phone that have been tested to work for other users (see wiki home page)
 
 ### My problem is not listed here.
