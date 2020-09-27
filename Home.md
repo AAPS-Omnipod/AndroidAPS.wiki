@@ -8,6 +8,12 @@ The current version is 0.4 (based on AAPS 2.7), which can be found here: https:/
 
 If you are testing, please enter your test setup here, just so that we know on what its being tested... https://docs.google.com/spreadsheets/d/1eNtXAWwrdVtDvsvXaR_72wgT9ICjZPNEBq8DbitCv_4/edit#gid=0
 
+## How can I communicate with the developers?
+Most of the communication happens on our omnipod-eros-testers channel on the WeAreNotWaiting Discord server.
+Use the invite link below to join this channel:
+
+[- Join the omnipod-eros-testers channel on Discord -](https://discord.gg/NhEUtzr)
+
 ## Setup
 
 For details on installing AndroidAPS on your phone see the [setup instructions](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/2-Setup-Instructions)
