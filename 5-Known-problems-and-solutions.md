@@ -79,5 +79,5 @@ Sometimes AAPS says it is connected but is unable to communicate with the pump. 
 * Report your issue on GitHub
 
 ### My problem is not listed here but I found the solution.
-* Join our the Discord channel and share this information ([You can join using this link](https://github.com/AAPS-Omnipod/AndroidAPS/wiki)).
+* Join our the Discord channel and share this information ([More info on the main Wiki page](https://github.com/AAPS-Omnipod/AndroidAPS/wiki)).
 * Remind us to add your solution to this list.
