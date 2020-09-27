@@ -1,4 +1,4 @@
-# AndroidAPS wiki for Eros 
+# AndroidAPS wiki for Eros pods
 This project targets Eros generation pods and replaces the need for the PDM.
 
 ## Current development & test version
