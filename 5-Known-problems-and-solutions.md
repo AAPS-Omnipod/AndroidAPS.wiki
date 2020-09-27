@@ -19,17 +19,17 @@ Optionally you can disable encryption of the settings files from the Maintenance
 
 **WARNING**: Make sure not to loose your password as without it you will not be able to import an encrypted settings settings file!
 
-### Where are the logfiles?
-* The logfiles are located on your phone in the directory "Android/data.info.nightscout.androidaps/files".
+### Logfiles
+The AAPS logfiles are located on your phone in the directory "Android/data.info.nightscout.androidaps/files".
 
-### How to get the logfiles (and how to send them)?
-There are several ways to get the logfiles, for instance to add them to an issue you are reporting on GitHub. Use whatever option is the most convenient for you:
+  There are several ways to get the logfiles, for instance to add them to an issue you are reporting on GitHub. Use whatever option is the most 
+  convenient for you:
 
-1. On the phone, open the logfile location. Maybe to attach them from your e-mail client or upload them to cloud storage like OneDrive or Dropbox.
+   1. On the phone, open the logfile location. Maybe to attach them from your e-mail client or upload them to cloud storage like OneDrive or Dropbox.
 
-2. Attach the phone to your PC using an USB cable.
+   2. Attach the phone to your PC using an USB cable.
 
-3. E-mail the logfiles from AAPS:
+   3. E-mail the logfiles from AAPS:
 
    For this you need to configure the e-mail address to use for sending logfiles.
    Go to preferences, scroll all the way down. Then, under maintenance Settings, Advanced, enter your e-mail address under Email recipient.
