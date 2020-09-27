@@ -6,7 +6,7 @@ This page in intended to present possible hints and/or solutions for solving gen
 
       "Android/data.info.nightscout.androidaps/files"
 
-      The "_engineering_mode_" (note: no file extension) can be just any file.
+  The "_engineering_mode_" (note: no file extension) can be just any file.
   Hint: copy/rename an existing logfile to "_engineering_mode_".
 
   Make sure to restart AndroidAPS for it to find the file and go into "developer mode"
