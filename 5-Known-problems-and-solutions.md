@@ -2,7 +2,7 @@
 This page in intended to present possible hints and/or solutions for solving general problems with using AndroidAPS-Omnipod.
 
 ### Can not select Omnipod for pump.
-* Make sure AndroidAPS is running in "_developer mode_" by placing a file named "_engineering_mode_" at the location where logfiles are stored:
+* Make sure AndroidAPS is running in "_developer mode_" by placing an blank/empty file named "_engineering_mode_" at the location where logfiles are stored:
   "Android/data.info.nightscout.androidaps/files"
 
   The "_engineering_mode_" file (note: no file extension) can be just any file.
@@ -10,7 +10,7 @@ This page in intended to present possible hints and/or solutions for solving gen
   Make sure to restart AndroidAPS for it to find the file and go into "developer mode".
 
 ### Location of the settings file.
-Settings files will be stored on your phone in the directory "AAPS".
+Settings files will be stored on your phone's internal storage in the directory "AAPS".
 
 The settings files are in .json format and are encrypted by default.
 Optionally you can disable encryption of the settings files from the Maintenance menu settings.
@@ -49,7 +49,7 @@ As a result your battery may drain faster but it is a good way to find out if ba
 The way battery savings is implemented greatly depends on the phone's brand, model and/or OS version. Because of it is almost impossible to give instructions to properly set battery savings for your setup. Experiment on what settings work best for you.
 
 ### Pump unreachable alerts.
-Make sure your phone stays in Bluetooth reach from RileyLink. Depending on the phone, RL and the environment Bluetooth range may vary from a few meters to up-to 30 meters. When the phone looses the connection with RL it tries to reconnect. Especially when this takes longer then a few minutes AAPS may fail to restore the connection. To reconnect, exit AAPS through the "..." menu and restart.
+Make sure your phone stays in Bluetooth reach from RileyLink (RL). Depending on the phone, RL and the environment Bluetooth range may vary from a few meters to up-to 30 meters. When the phone looses the connection with RL it tries to reconnect. Especially when this takes longer then a few minutes AAPS may fail to restore the connection. To reconnect, exit AAPS through the "..." menu and restart.
 
 (see also [battery savings](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#how-to-configure-battery-savings))
 
