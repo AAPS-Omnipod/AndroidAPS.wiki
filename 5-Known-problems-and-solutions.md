@@ -2,25 +2,27 @@
 This page in intended to present possible hints and/or solutions for solving general problems with using AndroidAPS-Omnipod
 
 ### I can not select Omnipod for pump.
-* Make sure AndroidAPS is running in "developer mode" by placing the "engineering_mode" file at the location where logfiles are stored:
+* Make sure AndroidAPS is running in "_developer mode_" by placing a file named "_engineering_mode_" at the location where logfiles are stored:
 
-  "Android/data.info.nightscout.androidaps/files"
+      "Android/data.info.nightscout.androidaps/files"
 
-The "engineering_mode" (note: no file extension) can be just any file.
+      The "_engineering_mode_" (note: no file extension) can be just any file.
+  Hint: copy/rename an existing logfile to "_engineering_mode_".
 
-Make sure to restart AndroidAPS for it to find the file and go into "developer mode"
-
-(Hint: copy/rename an existing logfile to "engineering_mode")
+  Make sure to restart AndroidAPS for it to find the file and go into "developer mode"
 
 ### I can not find my settings file.
-* Settings files will be stored on your phone in the AAPS directory.
+* Settings files will be stored on your phone in the directory "AAPS".
 
 ### Where are the logfiles (and how to send them)
+TODO: explain how to send
+
 * The logfiles are located on your phone in the directory "Android/data.info.nightscout.androidaps/files".
 
 ### How to configure battery savings.
 TODO:
-On the phone, go to settings and disable batery savings for:
+
+Setting proper battery savings is important to prevent your Phone's OS to suspend AndroidAPS and related app's and services when your phone is not being used. On the phone, go to settings and disable battery savings for:
 
 * AndroidAPS
 * xDrip or patched Dexcom app
@@ -50,11 +52,9 @@ TODO:
   Check if your phone is on the list of phone that have been tested to work for other users (see wiki home page)
 
 ### My problem is not listed here.
-TODO:
 * Join our the Discord channel and ask for help.
 * Report your issue on GitHub
 
 ### My problem is not listed here but I found the solution.
-TODO:
 * Join our the Discord channel and share this information.
 * Remind us to add your solution to this list.
