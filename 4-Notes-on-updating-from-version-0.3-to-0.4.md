@@ -35,13 +35,13 @@ Best to re-clone form GitHub to a new directory from https://github.com/AAPS-Omn
 * On the version control window (lower-left) select "Log" and verify you are seeing the latest commits.
 
 ### Updating for new commits from GutHub:
-* Select VCS->Git->Pull to get the latest commit sowell formatted wikiurces.
+* Select VCS->Git->Pull to get the latest commit sources.
 * Wait for Gradle to sync, then select Build->Rebuild Project.
 
 ### Build:
 * Select "Build->Rebuild Project".
 
-Build should be successful without errors (warnings can be ignored safely)
+Build should be successful without errors (warnings can be safely ignored)
 
 *  Select "Generate Signed Bundle / APK" to build your new .APK installer file
 
@@ -54,13 +54,12 @@ Build should be successful without errors (warnings can be ignored safely)
 
 ## Installing:
 * Export settings and uninstall v0.3, restart the phone.
-* Install v0.4
+* Install v0.4 apk file
 * You can import your v0.3 settings, taking your objectives and most of your settings. A warning on importing old-format settings, that's ok.
-* Re-create the _engineering_mode file, restart AAPS and select Omnipod as pump.
 * Activate a profile.
 * Check and update AAPS preferences.
 * Check the Pod tab: it should say "No pod active". When in doubt, select "Discard Pod"
-* Export your settings.
+* Export your settings and keep them in a safe location
 
 Make sure AAPS is receiving sensor data and is connected to Nightscout,
 
