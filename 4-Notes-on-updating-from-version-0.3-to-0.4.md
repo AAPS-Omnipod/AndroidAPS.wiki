@@ -16,9 +16,13 @@ Please help: we need thorough testing as much as possible to prepare for release
 For details setting up Android Studio and building see [Building the APK — AndroidAPS 2.7 documentation](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html)
 
 ### You will need to update Android Studio to version 4.0.
+
+**WARNING**: Do ***not*** update Gradle when Android Studio suggest to do so
+
 Best to re-clone form GitHub to a new directory from https://github.com/AAPS-Omnipod/AndroidAPS.git:
 * Open a new project and select "Get from version control".
 * Select "Git",  enter the cloning URL and a new empty destination directory
+
 ### Getting the latest commit:
 * Open Android Studio (AS) 
 * Make sure to select the omnipod_eros_dev branch by going through the VCS menu from VCS->Git->Branches, then under Remote Branches select omnipod_eros_dev (or alternatively open the menu at the lower right of the AS window).
