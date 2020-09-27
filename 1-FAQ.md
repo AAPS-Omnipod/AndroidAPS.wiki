@@ -18,4 +18,8 @@ This currently undefined. Current version is expected to be release soon as Andr
 If you want more detailed info on open tickets, please follow us on the Discord channel you can see what we still have left over in our Github issues.
 
 ## More FAQs
-If you think we forgot any FAQs, or if you have any improvements for this page, please report that on our Discord channel and we'll update it.
+If you think we forgot any FAQs, or if you have any improvements for this page, please report on our Discord channel and we'll update it.
+
+For more technical usage and troubleshooting information, see
+
+[Known-problems-and-solutions](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions)
