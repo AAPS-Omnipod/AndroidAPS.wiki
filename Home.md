@@ -1,5 +1,6 @@
 # AndroidAPS wiki for Eros pods
-This project targets Eros generation pods and replaces the need for the PDM.
+This project targets Eros generation pods (not Dash).
+Use of the AndroidAPS for Omnipod (referred throughout these pages as AAPS, AAPS-Eros, AAPS-Omnipod) requires a [433MHz RileLink](https://getrileylink.org/product/rileylink433) which is the bridge to communicate with Eros generation pods. 
 
 ## Current development & test version
 
