@@ -4,12 +4,6 @@ NO. We are still in development, which makes this plugin unreliable.
 ## How do I get setup?
 Please follow the [setup instructions wiki page](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/2-Setup-Instructions).
 
-## How can I communicate with the developers?
-Most of the communication happens on our omnipod-eros-testers channel on the WeAreNotWaiting Discord server.
-Use the invite link below to join this channel:
-
-[- Join the omnipod-eros-testers channel on Discord -](https://discord.gg/NhEUtzr)
-
 ## How should I report issues?
 Issues are reported on Github issues. Before you add a new issue, please take the time to look into existing issues to see if one of matches the issue you want to report. If so please just add comments and logs (and snapshots if it is an UI issue) to the existing issue. If your problem is something new (please also look at closed issues), please open new ticket.
 
