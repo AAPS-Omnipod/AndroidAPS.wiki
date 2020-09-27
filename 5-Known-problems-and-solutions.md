@@ -14,26 +14,46 @@ This page in intended to present possible hints and/or solutions for solving gen
 ### I can not find my settings file.
 * Settings files will be stored on your phone in the directory "AAPS".
 
-### Where are the logfiles (and how to send them)
+### Where are the logfiles
 TODO: explain how to send
 
 * The logfiles are located on your phone in the directory "Android/data.info.nightscout.androidaps/files".
 
-### How to configure battery savings.
-TODO:
+### How to get the logfiles (and how to send them)
+There are several ways to get the logfiles, for instance to add them to an issue you are reporting on GitHub. Use whatever option is the most convenient for you:
 
-Setting proper battery savings is important to prevent your Phone's OS to suspend AndroidAPS and related app's and services when your phone is not being used. On the phone, go to settings and disable battery savings for:
+1. On the phone, open the logfile location. Maybe to attach them from your e-mail client or upload them to cloud storage like OneDrive or Dropbox.
+
+2. Attach the phone to your PC using an USB cable.
+
+3. E-mail the logfiles from AAPS:
+
+   For this you need to configure the e-mail address to use for sending logfiles.
+   Go to preferences, scroll all the way down. Then, under maintenance Settings, Advanced, enter your e-mail address under Email recipient.
+   You can now send the latest logfiles to the e-mail address configured directly from AAPS
+   by going to the Maintenance menu and choosing "SEND LOGS BY EMAIL".
+
+### How to configure battery savings.
+Setting proper battery savings is important to prevent your Phone's OS to suspend AndroidAPS and related app's and services when your phone is not being used. As a result AAPS can not do its work and/or Bluetooth connections for sensor and Rileylink (RL) may be shut down causing "pump disconnected" alerts and communication errors.
+
+On the phone, go to settings->Apps and disable battery savings for:
 
 * AndroidAPS
 * xDrip or patched Dexcom app
-* Bluetooth system app
+* The Bluetooth system app (you may need to select for viewing system apps first)
 
-Alternatively, fully disable all battery savings on the phone.
-As a result your battery may drain faster but it is a good way to find out if battery savings is the problem.
+_Alternatively, fully disable all battery savings_ on the phone.
+As a result your battery may drain faster but it is a good way to find out if battery savings is causing your problem.
 
-### Getting pump unreachable alerts several time a day or at night.
-TODO:
-* Can be a problem related to battery savings.
+The way battery savings is implemented greatly depends on the phone's brand, model and/or OS version. Because of it is almost impossible to give instructions to properly set battery savings for your setup. Experiment on what settings work best for you.
+
+### Getting pump unreachable alerts.
+Make sure your phone stays in Bluetooth reach from RileyLink. Depending on the phone, RL and the environment Bluetooth range may vary from a few meters to up-to 30 meters. When the phone looses the connection with RL it tries to reconnect. Especially when this takes longer then a few minutes AAPS may fail to restore the connection. To reconnect, exit AAPS through the "..." menu and restart.
+
+(sse also "battery savings")
+
+### Getting pump unreachable alerts several times a day or at night.
+Make sure you have properly configured battery savings (see above). Your phone may be suspending AAPS services or even Bluetooth causing it to loose connection to RL.
 
 ### AAPS is connected, but can not communicate with the pump.
 TODO: 
