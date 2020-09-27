@@ -29,13 +29,13 @@ Best to re-clone form GitHub to a new directory from https://github.com/AAPS-Omn
 
 ### Getting the latest commit:
 * Open Android Studio (AS) 
-* Make sure to select the omnipod_eros_dev branch by going through the VCS menu from VCS->Git->Branches, then under Remote Branches select omnipod_eros_dev (or alternatively open the menu at the lower right of the AS window).
+* Make sure to select the omnipod_eros_dev branch by going through the VCS menu from VCS->Git->Branches, then under Remote Branches select omnipod_eros_dev (or alternatively open the menu at the lower right corner of the AS window).
 
 * From the AS menu, select "View->Tools Windows->version control".
 * On the version control window (lower-left) select "Log" and verify you are seeing the latest commits.
 
 ### Updating for new commits from GutHub:
-* Select VCS->Git->Pull to get the latest commit sources.
+* Select VCS->Git->Pull to get the latest commit sowell formatted wikiurces.
 * Wait for Gradle to sync, then select Build->Rebuild Project.
 
 ### Build:
