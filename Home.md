@@ -10,6 +10,7 @@ If you are testing, please enter your test setup here, just so that we know on w
 
 ## How can I communicate with the developers?
 Most of the communication happens on our omnipod-eros-testers channel on the WeAreNotWaiting Discord server.
+It is accessible to _both users and developers_ to answer question or discuss usage of AndroidAPS-Omnipod.
 Use the invite link below to join this channel:
 
 [- Join the omnipod-eros-testers channel on Discord -](https://discord.gg/NhEUtzr)
