@@ -17,7 +17,11 @@ For details setting up Android Studio and building see [Building the APK — And
 
 ### You will need to update Android Studio to version 4.0.
 
-**WARNING**: Do ***not*** update Gradle when Android Studio suggest to do so
+##### WARNING: 
+* Do ***not*** update Gradle when Android Studio suggest to do so.
+* Verify Android SDK 9.0 (Pie) is installed and selected
+
+##### GETTING the code:
 
 Best to re-clone form GitHub to a new directory from https://github.com/AAPS-Omnipod/AndroidAPS.git:
 * Open a new project and select "Get from version control".
