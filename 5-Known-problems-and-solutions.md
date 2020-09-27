@@ -1,7 +1,7 @@
 
 This page in intended to present possible hints and/or solutions for solving general problems with using AndroidAPS-Omnipod.
 
-### I can not select Omnipod for pump.
+### Can not select Omnipod for pump.
 * Make sure AndroidAPS is running in "_developer mode_" by placing a file named "_engineering_mode_" at the location where logfiles are stored:
   "Android/data.info.nightscout.androidaps/files"
 
@@ -9,7 +9,7 @@ This page in intended to present possible hints and/or solutions for solving gen
   Hint: copy/rename an existing logfile to "_engineering_mode_".
   Make sure to restart AndroidAPS for it to find the file and go into "developer mode".
 
-### I can not find my settings file.
+### Location of the settings file.
 Settings files will be stored on your phone in the directory "AAPS".
 
 The settings files are in .json format and are encrypted by default.
