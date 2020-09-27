@@ -19,10 +19,10 @@ Optionally you can disable encryption of the settings files from the Maintenance
 
 **WARNING**: Make sure not to loose your password as without it you will not be able to import an encrypted settings settings file!
 
-### Where are the logfiles
+### Where are the logfiles?
 * The logfiles are located on your phone in the directory "Android/data.info.nightscout.androidaps/files".
 
-### How to get the logfiles (and how to send them)
+### How to get the logfiles (and how to send them)?
 There are several ways to get the logfiles, for instance to add them to an issue you are reporting on GitHub. Use whatever option is the most convenient for you:
 
 1. On the phone, open the logfile location. Maybe to attach them from your e-mail client or upload them to cloud storage like OneDrive or Dropbox.
@@ -36,7 +36,7 @@ There are several ways to get the logfiles, for instance to add them to an issue
    You can now send the latest logfiles to the e-mail address configured directly from AAPS
    by going to the Maintenance menu and choosing "SEND LOGS BY EMAIL".
 
-### How to configure battery savings.
+### Configuring battery savings.
 Setting proper battery savings is important to prevent your Phone's OS to suspend AndroidAPS and related app's and services when your phone is not being used. As a result AAPS can not do its work and/or Bluetooth connections for sensor and Rileylink (RL) may be shut down causing "pump disconnected" alerts and communication errors.
 
 On the phone, go to settings->Apps and disable battery savings for:
@@ -50,12 +50,12 @@ As a result your battery may drain faster but it is a good way to find out if ba
 
 The way battery savings is implemented greatly depends on the phone's brand, model and/or OS version. Because of it is almost impossible to give instructions to properly set battery savings for your setup. Experiment on what settings work best for you.
 
-### Getting pump unreachable alerts.
+### Pump unreachable alerts.
 Make sure your phone stays in Bluetooth reach from RileyLink. Depending on the phone, RL and the environment Bluetooth range may vary from a few meters to up-to 30 meters. When the phone looses the connection with RL it tries to reconnect. Especially when this takes longer then a few minutes AAPS may fail to restore the connection. To reconnect, exit AAPS through the "..." menu and restart.
 
 (see also [battery savings](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#how-to-configure-battery-savings))
 
-### Getting pump unreachable alerts several times a day or at night.
+### Pump unreachable alerts several times a day or at night.
 Make sure you have properly configured battery savings (see above). Your phone may be suspending AAPS services or even Bluetooth causing it to loose connection to RL.
 
 ### AAPS is connected, but can not communicate with the pump.
