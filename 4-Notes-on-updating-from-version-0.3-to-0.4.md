@@ -1,6 +1,6 @@
 **You may consider updating from test version 0.3 to test version 0.4**
 ***
-Currently 0.4 is still officially "under development"  but released as AndroidAPS-Ominopd 2.7-0.4 is expected real soon now. Latest commits on the omnipod_eros_dev branch are now being  tested by some of the more experienced testers. First test result show 0.4 being very stable with no issues.
+Currently 0.4 is officially "under development" but release as AndroidAPS-Ominopd 2.7-0.4 is expected real soon now. Latest commits on the omnipod_eros_dev branch are being tested by some of the more experienced testers. First test results show 0.4 being very stable with no issues.
 
 If you feel up to it, please build and update to the latest commit for version 0.4 now.
 Please help: we need thorough testing as much as possible to prepare for release so we encourage you all to update and test.
@@ -36,7 +36,7 @@ Best to re-clone form GitHub to a new directory from https://github.com/AAPS-Omn
 
 ### Updating for new commits from GutHub:
 * Select VCS->Git->Pull to get the latest commit sources.
-* Wait for Gradle to sync, then select Build->Rebuild Project.
+* Wait for Gradle to sync.
 
 ### Build:
 * Select "Build->Rebuild Project".
@@ -53,12 +53,12 @@ Build should be successful without errors (warnings can be safely ignored)
 * Uninstall version 0.3 and restart your phone.
 
 ## Installing:
-* Export settings and uninstall v0.3, restart the phone.
-* Install v0.4 apk file
-* You can import your v0.3 settings, taking your objectives and most of your settings. A warning on importing old-format settings, that's ok.
+* Check: did you uninstall?.
+* Install the version 0.4 apk file.
+* You can import your version 0.3 settings, taking your objectives and most of your settings. You will get a warning on importing old-format settings, that's ok.
 * Activate a profile.
 * Check and update AAPS preferences.
-* Check the Pod tab: it should say "No pod active". When in doubt, select "Discard Pod"
+* Check the Pod tab: it should say "No pod active". When in doubt, select "Discard Pod".
 * Export your settings and keep them in a safe location
 
 Make sure AAPS is receiving sensor data and is connected to Nightscout,
