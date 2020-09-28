@@ -34,8 +34,10 @@ The AAPS logfiles are located on your phone in the directory "Android/data.info.
    You can now send the latest logfiles to the e-mail address configured directly from AAPS
    by going to the Maintenance menu and choosing "SEND LOGS BY EMAIL".
 
-### Configuring battery savings.
-Setting proper battery savings is important to prevent your Phone's OS to suspend AndroidAPS and related app's and services when your phone is not being used. As a result AAPS can not do its work and/or Bluetooth connections for sensor and Rileylink (RL) may be shut down causing "pump disconnected" alerts and communication errors.
+### Configuring battery savings
+The [setup instructions](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/2-Setup-Instructions#prerequisites) mention Disabling Power Management (aka Battery savings).
+
+Properly configuring Power Management is important to prevent your Phone's OS to suspend AndroidAPS and related app's and services when your phone is not being used. As a result AAPS can not do its work and/or Bluetooth connections for sensor and Rileylink (RL) may be shut down causing "pump disconnected" alerts and communication errors.
 
 On the phone, go to settings->Apps and disable battery savings for:
 
@@ -46,7 +48,7 @@ On the phone, go to settings->Apps and disable battery savings for:
 _Alternatively, fully disable all battery savings_ on the phone.
 As a result your battery may drain faster but it is a good way to find out if battery savings is causing your problem.
 
-The way battery savings is implemented greatly depends on the phone's brand, model and/or OS version. Because of it is almost impossible to give instructions to properly set battery savings for your setup. Experiment on what settings work best for you.
+The way battery savings is implemented greatly depends on the phone's brand, model and/or OS version. Because of this it is almost impossible to give instructions to properly set battery savings for your setup. Experiment on what settings work best for you.
 
 ### Pump unreachable alerts.
 Make sure your phone stays in Bluetooth reach from RileyLink (RL). Depending on the phone, RL and the environment Bluetooth range may vary from a few meters to up-to 30 meters. When the phone looses the connection with RL it tries to reconnect. Especially when this takes longer then a few minutes AAPS may fail to restore the connection. To reconnect, exit AAPS through the "..." menu and restart.
@@ -54,14 +56,17 @@ Make sure your phone stays in Bluetooth reach from RileyLink (RL). Depending on 
 (see also [battery savings](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#how-to-configure-battery-savings))
 
 ### Pump unreachable alerts several times a day or at night.
-Make sure you have properly configured battery savings (see above). Your phone may be suspending AAPS services or even Bluetooth causing it to loose connection to RL.
+Your phone may be suspending AAPS services or even Bluetooth causing it to loose connection to RL.
+
+(see [battery savings](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#how-to-configure-battery-savings))
 
 ### AAPS is connected, but can not communicate with the pump.
 
 1. Restart AAPS by exiting through the "..." menu.
 2. Restart the phone.
-3. Reset RileyLink (by switch on/off).
-Sometimes AAPS says it is connected but is unable to communicate with the pump. When restarting AAPS or the phone does not resolve the problem, in most cases "resetting" your RileyLink by switching off and on the Power restores communication.
+3. Reset RileyLink (by switching it on/off).
+
+Sometimes AAPS says it is connected but is unable to communicate with the pump. When restarting AAPS or the phone does not resolve the problem,  "resetting" your RileyLink by switching it "off" and "on" may restores communication.
 
 ### AAPS is not getting BG values from xDrip.
 * This can be caused by Nightscout issues.
