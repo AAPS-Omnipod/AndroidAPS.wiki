@@ -13,7 +13,7 @@
 4. In AAPS go to Maintenance and select Log settings, disable option "Autosense" (this options produces a lot of entries) and enable PUMP, PUMPCOMM, PUMPBTCOMM.
 5. Switch off any settings on your phone related to battery savings for AAPS, your sensor and maybe Bluetooth. Battery savings may cause unwanted Pump disconnects. Specific settings may depend on the Phone's Brand and OS version
 
-When you are updating from an existing 0.3 installation, also check [Notes-on-updating-from-version-0.3-to-0.4](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/4-Notes-on-updating-from-version-0.3-to-0.4)
+When you are updating from an existing 0.3 or 0.4 installation, also check [Notes-on-updating-from-version-0.3-to-0.4](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/4-Notes-on-updating-from-version-0.3-to-0.4)
 
 ## Using AAPS with Omnipod
 
