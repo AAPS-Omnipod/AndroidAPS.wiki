@@ -1,9 +1,21 @@
-**You may consider updating from test version 0.3 to test version 0.4**
-***
-Currently 0.4 is officially "under development" but release as AndroidAPS-Ominopd 2.7-0.4 is expected real soon now. Latest commits on the omnipod_eros_dev branch are being tested by some of the more experienced testers. First test results show 0.4 being very stable with no issues.
+***We recommend both 0.3 and older 0.4 users to upgrade to the latest commit***
 
-If you feel up to it, please build and update to the latest commit for version 0.4 now.
-Please help: we need thorough testing as much as possible to prepare for release so we encourage you all to update and test.
+The current state of the omnipod_eros_dev branch (commit ef1012173) is intended to be released as 2.7.0-omnipod-0.4.
+
+**What does this mean?**
+We feel that early testing has shown that recent omnipod_erod_dev commits are more reliable compared to 0.3 and early 0.4 versions. Also, all known Omnipod bugs have been fixed and all previously planned Omnipod improvements have been implemented. That's why we don't intend to make any changes before the 0.4 release, except for fixing any bug(s) that might be found during further testing.
+
+**Important note**
+
+_1. We (still) advise not to use it on human beings: https://github.com/AAPS-Omnipod/AndroidAPS/wiki._
+
+_2. Also, please keep in mind that AndroidAPS is open source software._
+
+_3. Always keep in mind the (AAPS safety instructions) https://androidaps.readthedocs.io/en/latest/EN/Getting-Started/Safety-first.html._
+***
+
+It is recommended to update to the latest 0.4 commit.
+We need thorough testing as much as possible to prepare for release so we encourage you all to update and test, please help.
 
 > **_Note that upgrading from version 0.3 to version 0.4 is not supported!_**
 >
