@@ -54,7 +54,7 @@ Build should be successful without errors (warnings can be safely ignored)
 
 ## Installing:
 * Check: did you uninstall?
-* Install the version 0.4 apk file.
+* Install the version 0.4 .APK file.
 * You can import your version 0.3 settings, taking your objectives and most of your settings. You will get a warning on importing old-format settings, that's ok.
 * Activate Omnipod for pump.
 (make sure you have the [engineering_mode file](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#can-not-select-omnipod-for-pump) in place)
@@ -70,4 +70,4 @@ You are now ready to start using AAPS:
 Activate a new Pod.
 
 #### Note on updating
-In case you think you are already running a recent version but would like to install an 0.4 version update you can do an 'inplace' update: Just run the .apk installer for the newer version to update. The application will restart when done.
+Once you are running a recent version 0.4 commit but would like to install a version update you can do an 'inplace' update: Exit the application and run the .APK installer for the newer version to update. The application will restart when done.
