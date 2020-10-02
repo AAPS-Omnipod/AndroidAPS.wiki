@@ -4,7 +4,7 @@ Use of the AndroidAPS for Omnipod (referred throughout these pages as AAPS, AAPS
 
 ## Current development & test version
 
-The current development version is 0.4 (based on AAPS 2.7), which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS under the _omnipod_eros_dev_ branch - this will soon be released as 0.4 and commit _g6fa01f88_ is recommended for everyone testing (over version 0.3).  Earlier Test version 0.3 is under _omnipod_eros_ branch.
+The current development version is 0.4 (based on AAPS 2.7), which can be found here: https://github.com/AAPS-Omnipod/AndroidAPS under the _omnipod_eros_dev_ branch - this will soon be released as 0.4 and commit _6fa01f88_ is recommended for everyone testing (over version 0.3).  Earlier Test version 0.3 is under _omnipod_eros_ branch.
 
 ## List of Eros test setups
 
