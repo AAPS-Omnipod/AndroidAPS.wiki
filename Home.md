@@ -6,6 +6,14 @@ Use of the AndroidAPS for Omnipod (referred throughout these pages as AAPS, AAPS
 
 The current development version is 0.4 (based on AAPS 2.7), which can be found at https://github.com/AAPS-Omnipod/AndroidAPS under the _omnipod_eros_dev_ branch - this will soon be released as 0.4 and is [recommended for everyone testing](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/4-Notes-on-updating-from-version-0.3-to-0.4).
 
+### Important note
+
+_1. We advise not to use it on human beings: https://github.com/AAPS-Omnipod/AndroidAPS/wiki._
+
+_2. Also, please keep in mind that AndroidAPS is open source software._
+
+_3. Always keep in mind the (AAPS safety instructions) https://androidaps.readthedocs.io/en/latest/EN/Getting-Started/Safety-first.html._
+
 ## List of Eros test setups
 
 If you are testing, please enter your test setup here, just so that we know on what its being tested... https://docs.google.com/spreadsheets/d/1eNtXAWwrdVtDvsvXaR_72wgT9ICjZPNEBq8DbitCv_4/edit#gid=0
