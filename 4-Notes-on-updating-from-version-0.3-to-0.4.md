@@ -86,7 +86,7 @@ Build should be successful without errors (warnings can be safely ignored)
 Make sure to verify AndroidAPS is working as expected.
 
 _Remark:_
-After activation of the Pod you may consider to do _another_ export of your settings. This settings file will then hold the current state of your Pod. This way you can reimport your settings safely when needed without loosing you currently active Pod.
+After activation of the Pod this may be a good time to do _another_ export of your settings. The resulting settings file will then hold the current state of your Pod. This way you can reimport your settings safely when needed without [loosing you currently active Pod](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#can-i-import-my-settings-file-when-on-an-active-pod).
 
 ### Note on updating
 Once you are running a recent version 0.4 commit but would like to install a version update you can do an 'inplace' update: Exit the application and run the .APK installer for the newer version to update. The application will restart when done.
