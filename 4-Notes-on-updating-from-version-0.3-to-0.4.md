@@ -52,6 +52,7 @@ Best to re-clone form GitHub to a new directory from https://github.com/AAPS-Omn
 * Wait for Gradle to sync.
 
 ### Build:
+* Wait for Gradle to sync.
 * Select "Build->Rebuild Project".
 
 Build should be successful without errors (warnings can be safely ignored)
