@@ -1,4 +1,8 @@
+**[0.4](https://github.com/AAPS-Omnipod/AndroidAPS)** (test version)
 
+* AndroidAPS Version: 2.7
+
+   More information expected soon...
 
 **[0.3](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.3)** (test version)
 
