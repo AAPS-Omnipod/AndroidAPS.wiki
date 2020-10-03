@@ -80,7 +80,7 @@ Build should be successful without errors (warnings can be safely ignored)
 
 #### You are now ready to start using AAPS:
 * Make sure AAPS is receiving sensor data and is connected to Nightscout,
-* Recheck your phones settings on battery savings for AndroidAPS (they may be undone with uninstalling 0.3).
+* _Important:_ Recheck your phones settings on battery savings for AndroidAPS (they may be undone with uninstalling 0.3).
 * Restart your phone when done.
 
 #### Activate a new Pod.
