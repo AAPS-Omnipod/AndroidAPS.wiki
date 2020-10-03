@@ -23,7 +23,7 @@ No! You may loose your Pod unless...
 In addition to your preference settings and Objectives the settings file also stores the current Pod state:
 
 * Importing an older settings file will import an outdated Pod state and your currently active Pod will be lost.
-* When you are on an active Pod you can import settings that where saved after Pod was activated.
+* When you are on an active Pod you can import settings that were saved after Pod was activated.
 Use this when you need to uninstall and then reinstall AndroidAPS.
 
 ### Logfiles
