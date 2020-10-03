@@ -15,7 +15,7 @@ Most of the communication happens on our omnipod-eros-testers channel on the WeA
 It is accessible to _both users and developers_ to answer question or discuss usage of AndroidAPS-Omnipod.
 Use the invite link below to join this channel:
 
-[- If you are using AndroidAPS-Omnicore please join the omnipod-eros-testers channel on Discord -](https://discord.gg/NhEUtzr)
+* [Join the omnipod-eros-testing channel on Discord](https://discord.gg/NhEUtzr)
 
 ## Setup
 
