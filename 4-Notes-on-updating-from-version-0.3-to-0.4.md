@@ -1,3 +1,5 @@
+## Why update?
+
 ***We recommend both 0.3 and older 0.4 users to upgrade to the latest commit***
 
 The current state of the omnipod_eros_dev branch (commit ef1012173) is intended to be released as 2.7.0-omnipod-0.4.
@@ -12,9 +14,8 @@ _1. We (still) advise not to use it on human beings: https://github.com/AAPS-Omn
 _2. Also, please keep in mind that AndroidAPS is open source software._
 
 _3. Always keep in mind the (AAPS safety instructions) https://androidaps.readthedocs.io/en/latest/EN/Getting-Started/Safety-first.html._
-***
 
-It is recommended to update to the latest 0.4 commit.
+Please stay up to date with the latest 0.4 commits and check our Discord channel regularly for important information on updates and/or announcements.
 We need thorough testing as much as possible to prepare for release so we encourage you all to update and test, please help.
 
 > **_Note that upgrading from version 0.3 to version 0.4 is not supported!_**
@@ -61,25 +62,31 @@ Build should be successful without errors (warnings can be safely ignored)
 
 ## Preparations for installation:
 * De-activate your Pod. You can not take an active Pod from 0.3 to 0.4.
-* Export your settings and store a copy of it in a save place.
+* Export your settings now and store a copy of it in a save place.
 * Uninstall version 0.3 and restart your phone.
 
 ## Installing:
 * Check: did you uninstall?
 * Install the version 0.4 .APK file.
-* You can import your version 0.3 settings, taking your objectives and most of your settings. You will get a warning on importing old-format settings, that's ok.
+* You can import your version 0.3 settings, taking your objectives and most of your settings (but not all). You will get a warning on importing old-format settings, that's ok.
 * Activate Omnipod for pump.
 (make sure you have the [engineering_mode file](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#can-not-select-omnipod-for-pump) in place)
-* Activate a profile.
+* Check your sensor source.
 * Check and update AAPS preferences.
+* Check and activate a profile.
 * Check the Pod tab: it should say "No pod active". When in doubt, select "Discard Pod".
 * Export your settings and keep them in a safe location.
 
-You are now ready to start using AAPS:
+#### You are now ready to start using AAPS:
 * Make sure AAPS is receiving sensor data and is connected to Nightscout,
 * Recheck your phones settings on battery savings for AndroidAPS (they may be undone with uninstalling 0.3).
-* Restart your phone when done
-Activate a new Pod.
+* Restart your phone when done.
 
-#### Note on updating
+#### Activate a new Pod.
+Make sure to verify AndroidAPS is working as expected.
+
+_Remark:_
+After activation of the Pod you may consider to do _another_ export of your settings. This settings file will then hold the current state of your Pod. This way you can reimport your settings safely when needed without loosing you currently active Pod.
+
+### Note on updating
 Once you are running a recent version 0.4 commit but would like to install a version update you can do an 'inplace' update: Exit the application and run the .APK installer for the newer version to update. The application will restart when done.
