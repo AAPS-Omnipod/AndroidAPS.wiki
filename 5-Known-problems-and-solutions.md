@@ -2,6 +2,9 @@
 This page in intended to present possible hints and/or solutions for solving general problems with using AndroidAPS-Omnipod.
 
 ### Can not select Omnipod for pump.
+
+You may also get the following message: "_running dev version. Closed loop is disabled_"
+
 * Make sure AndroidAPS is running in "_developer mode_" by placing a file named "_engineering_mode_" at the location where logfiles are stored:
   "Android/data/info.nightscout.androidaps/files"
 
