@@ -1,6 +1,15 @@
 
 This page in intended to present possible hints and/or solutions for solving general problems with using AndroidAPS-Omnipod.
 
+### While trying to build I get an error stating the file name is too long.
+Possible solutions:
+
+* Move your sources to a directory closer to the root directory of your drive (e.g. "c:\src\AndroidAPS-EROS")
+
+From Android Studio:
+* Make sure "Gradle" is done syncing and indexing after opening the project and pulling from GitHub
+* Execute a _Build->Clean Project_ before doing a _Rebuild Project_
+
 ### Can not select Omnipod for pump.
 
 You may also get the following message: "_running dev version. Closed loop is disabled_"
