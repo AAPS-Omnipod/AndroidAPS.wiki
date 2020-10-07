@@ -1,7 +1,8 @@
 
 This page in intended to present possible hints and/or solutions for solving general problems with using AndroidAPS-Omnipod.
 
-### While trying to build I get an error stating the file name is too long.
+### Build error: file name too long
+While trying to build I get an error stating the file name is too long.
 Possible solutions:
 
 * Move your sources to a directory closer to the root directory of your drive (e.g. "c:\src\AndroidAPS-EROS")
