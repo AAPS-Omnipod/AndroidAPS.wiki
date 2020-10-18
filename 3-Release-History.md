@@ -1,4 +1,4 @@
-**[0.4](https://github.com/AAPS-Omnipod/AndroidAPS)** (test version)
+**[0.4](https://github.com/AAPS-Omnipod/AndroidAPS/tree/omnipod_eros_dev)** (test version)
 
 * AndroidAPS Version: 2.7
 
