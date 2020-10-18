@@ -83,7 +83,7 @@ Your phone may be suspending AAPS services or even Bluetooth causing it to loose
 (see [battery savings](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#how-to-configure-battery-savings))
 
 ### AAPS is connected, but can not communicate with the pump.
-
+Try one of the following: 
 1. Restart AAPS by exiting through the "..." menu.
 2. Restart the phone.
 3. Reset RileyLink (by switching it on/off).
