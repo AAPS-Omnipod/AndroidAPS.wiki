@@ -1,26 +1,25 @@
 ## Why update?
 
-***We recommend both 0.3 and older 0.4 users to upgrade to the latest commit***
-
-The current state of the omnipod_eros_dev branch (commit ef1012173) is intended to be released as 2.7.0-omnipod-0.4.
+***We recommend both 0.3 and older 0.4 users to upgrade to the latest version***
 
 **What does this mean?**
 
-We feel that early testing has shown that recent omnipod_erod_dev commits are more reliable compared to 0.3 and early 0.4 versions. Also, all known Omnipod bugs have been fixed and all previously planned Omnipod improvements have been implemented. That's why we don't intend to make any changes before the 0.4 release, except for fixing any bug(s) that might be found during further testing.
+We feel that testing has shown that version 0.4 is more reliable compared to 0.3 and early 0.4 tests versions.
+Also known Omnipod bugs have been fixed and all previously planned Omnipod improvements have been implemented.
 
 ### Important note
 
-_1. We (still) advise not to use it on human beings: https://github.com/AAPS-Omnipod/AndroidAPS/wiki._
+_1. We (still) advise not to use it on human beings: https://github.com/AAPS-Omnipod/AndroidAPS/wiki_
 
 _2. Also, please keep in mind that AndroidAPS is open source software._
 
 _3. Always keep in mind the (AAPS safety instructions) https://androidaps.readthedocs.io/en/latest/EN/Getting-Started/Safety-first.html._
 
 ***
-Please stay up to date with the latest 0.4 commits and check our Discord channel regularly for important information on updates and/or announcements.
-We need thorough testing as much as possible to prepare for release so we encourage you all to update and test, please help.
+Please stay up to date with the latest on version 0.4 and check our Discord channel regularly for important information on updates and/or announcements.
+We need thorough testing as much as possible so we encourage you all to test, please help.
 
-> **_Note that upgrading from version 0.3 to version 0.4 is not supported!_**
+> **(!)_Note that upgrading from version 0.3 to version 0.4 is not 'supported':_**
 > **_You need to deactivate any active Pod and uninstall version 0.3 before installing version 0.4._**
 > **_See "Preparations for installation" below._**
 ***
@@ -32,7 +31,7 @@ For details setting up Android Studio and building see [Building the APK — And
 
 ##### WARNING: 
 * Do ***not*** update Gradle when Android Studio suggest to do so.
-* Verify Android SDK 9.0 (Pie) is installed and selected
+* Verify the Android SDK 9.0 (Pie) is installed and selected
 
 ##### GETTING the code:
 
@@ -42,12 +41,13 @@ Best to re-clone form GitHub to a new directory from https://github.com/AAPS-Omn
 
 ### Getting the latest commit:
 * Open Android Studio (AS) 
-* Make sure to select the omnipod_eros_dev branch by going through the VCS menu from VCS->Git->Branches, then under Remote Branches select omnipod_eros_dev (or alternatively open the menu at the lower right corner of the AS window).
+* Make sure to select the _omnipod_eros_ branch by going through the VCS menu from VCS->Git->Branches,
+then under Remote Branches select omnipod_eros (or alternatively open the menu at the lower right corner of the AS window).
 
 * From the AS menu, select "View->Tools Windows->version control".
 * On the version control window (lower-left) select "Log" and verify you are seeing the latest commits.
 
-### Updating for new commits from GutHub:
+### Updating for new commits from GitHub:
 * Select VCS->Git->Pull to get the latest commit sources.
 * Wait for Gradle to sync.
 
@@ -90,4 +90,4 @@ _Remark:_
 After activation of the Pod this may be a good time to do _another_ export of your settings. The resulting settings file will then hold the current state of your Pod. This way you can reimport your settings safely when needed without [loosing you currently active Pod](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#can-i-import-my-settings-file-when-on-an-active-pod).
 
 ### Note on updating
-Once you are running a recent version 0.4 commit but would like to install a version update you can do an 'inplace' update: Exit the application and run the .APK installer for the newer version to update. The application will restart when done.
+Once you are running version 0.4 and would like to install a version update you can do an 'inplace' update: Exit the application and run the .APK installer for the newer version to update. The application will restart when done.
