@@ -2,9 +2,9 @@
 This project targets Eros generation pods (not Dash).
 Use of the AndroidAPS for Omnipod (referred throughout these pages as AAPS, AAPS-Eros, AAPS-Omnipod) requires a [433MHz RileLink](https://getrileylink.org/product/rileylink433) which is the bridge to communicate with Eros generation pods. 
 
-## Current development & test version
+## Current version
 
-The current development version is 0.4 (based on AAPS 2.7), which can be found at https://github.com/AAPS-Omnipod/AndroidAPS under the _omnipod_eros_dev_ branch - this will soon be released as 0.4 and is [recommended for everyone testing](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/4-Notes-on-updating-from-version-0.3-to-0.4).
+The latest released test version is 0.4 (based on AAPS 2.7), which can be found at https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.4. Please review the [noted on updating from 0.3 to 0.4](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/4-Notes-on-updating-from-version-0.3-to-0.4) if you're upgrading from 0.3 or an older 0.4 development version.
 
 ### Important note
 
@@ -30,14 +30,7 @@ Use the invite link below to join this channel:
 For details on installing AndroidAPS on your phone see the [setup instructions](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/2-Setup-Instructions)
 
 ## Known 'major' issues and workarounds
-
-There are a few issues that we consider major issues. Please review these issues and corresponding workarounds below. There is no need to report these as we are obviously aware of them. We will look into fixing them properly in future test versions. **If you find any other issue, please review all open Github issues before reporting, as there are a few smaller issues that are not in the list below.**
-
-* It might happen that you can't continue the setup wizard after selecting Omnipod. If this is the case, please select Virtual Pump and finish the wizard, and when you completed the wizard, go to Config Builder, select Omnipod and configure.
-
-* On startup, the Overview tab will show a yellow warning saying that the pump is suspended. Please click on the Omnipod tab and then return to the Overview tab to make this message disappear. Likewise, you can sometimes incorrectly get a 'No active pod' notification, which you can make disappear in the same manner.
-
-* Sometimes AAPS will loose connection to the RileyLink, although the connection indication light on your RileyLink could still be green. You will receive a Pump unreachable warning when this happens (after half an hour). To reconnect, please exit the application through "..." menu and reopen AAPS.
+* Sometimes AAPS will loose connection to the RileyLink, although the connection indication light on your RileyLink could still be green. To reconnect, please exit the application through "..." menu and reopen AAPS.
 
 For more also see the technical [FAQ wiki page](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/1-FAQ)
 
