@@ -37,29 +37,50 @@ Instruction below are for building current stable version 0.4 of AndroidAPS 2.7.
 
 ##### GETTING the code:
 
-Best to re-clone form GitHub to a new directory from https://github.com/AAPS-Omnipod/AndroidAPS.git:
+Best to re-clone form GitHub to a _new directory_ from https://github.com/AAPS-Omnipod/AndroidAPS.git:
 * Open a new project and select "Get from version control".
-* Select "Git",  enter the cloning URL and a new empty destination directory
+* Select "Git", enter the cloning URL and a new empty destination directory
 
-### Getting the latest commit:
+      Wait for Gradle to sync (this may take a while - be patient)
+      Android may inform you on Android Studio and plugin updates being available: **ignore for now!**
+
+* When Gradle is done syncing, you may have a message "Outdated Bundled Kotlin Compiler":
+If so, choose "update".
+
+      After updating close Androids Studio and then re-open.
+      Gradle start resyncing the projects. Wait until it is finished. This may take a while - be patient and wait until it says it is done...
+
+### Checking the latest commit:
 * Open Android Studio (AS) 
-* Make sure to select the _omnipod_eros_ branch by going through the VCS menu from VCS->Git->Branches,
-then under Remote Branches select omnipod_eros (or alternatively open the menu at the lower right corner of the AS window).
+* Make sure the active branch is _omnipod_eros_ branch
+
+ This is the default branch. Look at the right-bottum corner of the Android Studio Window. It should say "omnipod_eros"
+
+      Optional: When needed you can select an alternate branch by going through the VCS menu from VCS->Git->Branches,
+      then under Remote Branches select omnipod_eros (or alternatively open the menu at the lower right corner of the AS window).
 
 * From the AS menu, select "View->Tools Windows->version control".
 * On the version control window (lower-left) select "Log" and verify you are seeing the latest commits.
 
-### Updating for new commits from GitHub:
+#### You may skip this step unless you need to update your existing project for a newer version commit:
+Updating for new commits from GitHub (you may skip this unless you need to update your existing project for a newer version commit)
 * Select VCS->Git->Pull to get the latest commit sources.
 * Wait for Gradle to sync.
 
-### Build:
+### Build the project
 * Wait for Gradle to sync.
-* Select "Build->Rebuild Project".
+* Select "Build->Rebuild Project" to rebuild the project
 
+When done you should see a "BUILD SUCCESFULL"
 Build should be successful without errors (warnings can be safely ignored)
 
+### Generate the .APK installer files
 *  Select "Generate Signed Bundle / APK" to build your new .APK installer file
+For details see the AndroidAPS documentation on [generate-signed-apk](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html#generate-signed-apk)
+
+Done!
+
+You are now ready to move your newly build .APK installer files to your phone for installing.
 
 ***
 
