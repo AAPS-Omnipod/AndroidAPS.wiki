@@ -31,6 +31,16 @@ Instruction below are specific for building current stable version 0.4 of Androi
 
 _This document assumes the user is familiar with building AndroidAPS and has setup a PC running Android Studio and created a key store for building .apk installer files. Please read AndroidAPS documentation for details._
 
+For building you need to go through the following steps:
+
+1. Clone form Git to a new empty directory from https://github.com/AAPS-Omnipod/AndroidAPS.git (default branch)
+2. Let Gradle sync, configure for building.
+3. Menu->Build->Rebuild the project to make sure it compiles without errors (warnings are ok)
+4. Menu->Build->Generate Signed APK
+5. Install.
+
+For detailed instructions, please read on...
+
 ### You will need to update Android Studio to version 4.0.
 
 ##### WARNING: 
