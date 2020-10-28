@@ -1,6 +1,6 @@
 **[0.4](https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.4)** (current test release)
 
-Note: this release is not backwards compatible with previous releases! Make sure to deactivate your current Pod before exporting your settings and upgrading to 0.4.
+Note: this release is not backwards compatible with previous versions! Make sure to deactivate your current Pod before exporting your settings and upgrading to 0.4.
 
 - Merged AAPS 2.7.0
 - Several pairing and communication improvements based on the latest OpenOmni insights
