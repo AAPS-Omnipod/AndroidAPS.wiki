@@ -85,6 +85,8 @@ You are now ready to move your newly build .APK installer files to your phone fo
 ***
 
 ## Preparations for installation:
+_Only in case you are already running the release version 0.4_ and need to update to a newer version you may choose to do an update install (Please see the note at the end of this document). Otherwise carefully follow the instructions below:
+
 * De-activate your Pod. You can not take an active Pod from 0.3 to 0.4.
 * Export your settings now and store a copy of it in a save place.
 * Uninstall version 0.3 and restart your phone.
@@ -112,5 +114,5 @@ Make sure to verify AndroidAPS is working as expected.
 _Remark:_
 After activation of the Pod this may be a good time to do _another_ export of your settings. The resulting settings file will then hold the current state of your Pod. This way you can reimport your settings safely when needed without [loosing you currently active Pod](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#can-i-import-my-settings-file-when-on-an-active-pod).
 
-### Note on updating
-Once you are running version 0.4 and would like to install a version update you can do an 'inplace' update: Exit the application and run the .APK installer for the newer version to update. The application will restart when done.
+# Note on updating your current version 0.4 installation
+Once you are running the release version 0.4 and would like to install a version update you can do an 'inplace' update: Exit the application and run the .APK installer for the newer version to update. The application will restart when done.
