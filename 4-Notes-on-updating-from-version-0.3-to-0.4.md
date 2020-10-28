@@ -1,25 +1,14 @@
-## Why update?
-
-***We recommend both 0.3 and early 0.4 test version users to upgrade to the latest version 0.4 as soon as possible***
-
-**What does this mean?**
-
-We feel that testing has shown that version 0.4 is more reliable compared to 0.3 and early 0.4 tests versions.
-Also known Omnipod bugs have been fixed and all previously planned Omnipod improvements have been implemented.
-
 ### Important note
 
-_1. We (still) advise not to use it on human beings: https://github.com/AAPS-Omnipod/AndroidAPS/wiki_
+_1. We (still) advise not to use this software human beings: https://github.com/AAPS-Omnipod/AndroidAPS/wiki_
 
-_2. Also, please keep in mind that AndroidAPS is open source software._
-
-_3. Always keep in mind the (AAPS safety instructions) https://androidaps.readthedocs.io/en/latest/EN/Getting-Started/Safety-first.html._
+_2. Always keep in mind the (AAPS safety instructions) https://androidaps.readthedocs.io/en/latest/EN/Getting-Started/Safety-first.html._
 
 ***
 Please stay up to date with the latest on version 0.4 and check our Discord channel regularly for important information on updates and/or announcements.
 We need thorough testing as much as possible so we encourage you all to test, please help.
 
-> **(!)_Note that upgrading from version 0.3 to version 0.4 is not 'supported':_**
+> **(!)_Note that upgrading version 0.4 is not backwards compatible with older (development) versions:_**
 > **_You need to deactivate any active Pod and uninstall version 0.3 before installing version 0.4._**
 > **_See "Preparations for installation" below._**
 ***
@@ -27,7 +16,7 @@ We need thorough testing as much as possible so we encourage you all to test, pl
 ## Building the .APK:
 For details setting up Android Studio and building see [Building the APK — AndroidAPS 2.7 documentation](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html)
 
-Instruction below are specific for building AndroidAPS 2.7.0-Omnipod-0.4 from the **omnipod_eros** branche at https://github.com/AAPS-Omnipod/AndroidAPS.git
+Instruction below are specific for building AndroidAPS 2.7.0-Omnipod-0.4.0 from the **omnipod_eros** branch at https://github.com/AAPS-Omnipod/AndroidAPS.git
 
 _This document assumes the user is familiar with building AndroidAPS and has setup a PC running Android Studio and created a key store for building .apk installer files. Please read AndroidAPS documentation for details._
 
@@ -41,7 +30,7 @@ For building you need to go through the following steps:
 
 For detailed instructions, please read on...
 
-### You will need to update Android Studio to version 4.0.
+### You will need to update Android Studio to version 4.1.
 
 ##### WARNING: 
 * Do ***not*** update Gradle when Android Studio suggest to do so.
