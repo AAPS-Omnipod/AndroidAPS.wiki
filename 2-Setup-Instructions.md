@@ -27,5 +27,4 @@ You can try the following:
 2. Restart AndroidAPS through the "..." menu "Exit" option.
 3. Disable Bluetooth, wait 10s and enable it again. This will force reconnecting to RileyLink (won't work on Samsung with 9.x or 10.x Android).
 4. Reset RileyLink (turn off wait 10s and turn on), after you do that do not forget to run "Reset RileyLink Config" action.
-5. Try 4 and 3 together (you don't need to call the action).
-6. Reset RileyLink and reset phone.
+5. Try 4 and 3 together.
