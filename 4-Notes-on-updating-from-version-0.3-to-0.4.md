@@ -27,7 +27,9 @@ We need thorough testing as much as possible so we encourage you all to test, pl
 ## Building the .APK:
 For details setting up Android Studio and building see [Building the APK — AndroidAPS 2.7 documentation](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html)
 
-Instruction below are for building current stable version 0.4 of AndroidAPS 2.7.0-Omnipod-0.4 from the **omnipod_eros** branche at https://github.com/AAPS-Omnipod/AndroidAPS.git
+Instruction below are specific for building current stable version 0.4 of AndroidAPS 2.7.0-Omnipod-0.4 from the **omnipod_eros** branche at https://github.com/AAPS-Omnipod/AndroidAPS.git
+
+_This document assumes the user is familiar with building AndroidAPS and has setup a PC running Android Studio and created a key store for building .apk installer files. Please read AndroidAPS documentation for details._
 
 ### You will need to update Android Studio to version 4.0.
 
