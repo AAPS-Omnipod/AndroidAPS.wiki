@@ -27,7 +27,7 @@ We need thorough testing as much as possible so we encourage you all to test, pl
 ## Building the .APK:
 For details setting up Android Studio and building see [Building the APK — AndroidAPS 2.7 documentation](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html)
 
-Instruction below are specific for building current stable version 0.4 of AndroidAPS 2.7.0-Omnipod-0.4 from the **omnipod_eros** branche at https://github.com/AAPS-Omnipod/AndroidAPS.git
+Instruction below are specific for building AndroidAPS 2.7.0-Omnipod-0.4 from the **omnipod_eros** branche at https://github.com/AAPS-Omnipod/AndroidAPS.git
 
 _This document assumes the user is familiar with building AndroidAPS and has setup a PC running Android Studio and created a key store for building .apk installer files. Please read AndroidAPS documentation for details._
 
@@ -35,8 +35,8 @@ For building you need to go through the following steps:
 
 1. Clone form Git to a new empty directory from https://github.com/AAPS-Omnipod/AndroidAPS.git (default branch)
 2. Let Gradle sync, configure for building.
-3. Menu->Build->Rebuild the project to make sure it compiles without errors (warnings are ok)
-4. Menu->Build->Generate Signed APK
+3. Menu->Build->Rebuild the project to make sure it compiles without errors.
+4. Menu->Build->Generate Signed APK.
 5. Install.
 
 For detailed instructions, please read on...
@@ -45,7 +45,7 @@ For detailed instructions, please read on...
 
 ##### WARNING: 
 * Do ***not*** update Gradle when Android Studio suggest to do so.
-* Verify the Android SDK 9.0 (Pie) is installed and selected
+* Verify the Android SDK 9.0 (Pie) is installed and selected.
 
 ##### GETTING the code:
 
@@ -54,40 +54,38 @@ Best to re-clone form GitHub to a _new directory_ from https://github.com/AAPS-O
 * Select "Git", enter the cloning URL and a new empty destination directory
 
       Wait for Gradle to sync (this may take a while - be patient)
-      Android may inform you on Android Studio and plugin updates being available: **ignore for now!**
+      Android Studio may inform you on plugin updates being available: **ignore for now!**
 
-* When Gradle is done syncing, you may have a message "Outdated Bundled Kotlin Compiler":
+* When Gradle is done syncing, you may have a message on "Outdated Bundled Kotlin Compiler":
 If so, choose "update".
 
       After updating close Androids Studio and then re-open.
-      Gradle start resyncing the projects. Wait until it is finished. This may take a while - be patient and wait until it says it is done...
+      Gradle will start resyncing the projects. Wait until it is finished. This may take a while - be patient and wait until it says it is done...
 
 ### Checking the latest commit:
 * Open Android Studio (AS) 
 * Make sure the active branch is _omnipod_eros_ branch
 
- This is the default branch. Look at the right-bottum corner of the Android Studio Window. It should say "omnipod_eros"
+ This is the default branch. Look at the right-bottom corner of the Android Studio Window. It should say "omnipod_eros"
 
-      Optional: When needed you can select an alternate branch by going through the VCS menu from VCS->Git->Branches,
+      _Optional_: When needed you can select an alternate branch by going through the VCS menu from VCS->Git->Branches,
       then under Remote Branches select omnipod_eros (or alternatively open the menu at the lower right corner of the AS window).
 
 * From the AS menu, select "View->Tools Windows->version control".
 * On the version control window (lower-left) select "Log" and verify you are seeing the latest commits.
 
 #### You may skip this step unless you need to update your existing project for a newer version commit:
-Updating for new commits from GitHub (you may skip this unless you need to update your existing project for a newer version commit)
-* Select VCS->Git->Pull to get the latest commit sources.
-* Wait for Gradle to sync.
+To update for new commits from GitHub, select Menu->VCS->Git->Pull to get the latest commit sources.
 
 ### Build the project
 * Wait for Gradle to sync.
-* Select "Build->Rebuild Project" to rebuild the project
+* Select "Menu->Build->Rebuild Project" to rebuild the project
 
 When done you should see a "BUILD SUCCESFULL"
 Build should be successful without errors (warnings can be safely ignored)
 
 ### Generate the .APK installer files
-*  Select "Generate Signed Bundle / APK" to build your new .APK installer file
+*  Select "Menu->Generate Signed Bundle / APK" to build your new .APK installer file.
 For details see the AndroidAPS documentation on [generate-signed-apk](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html#generate-signed-apk)
 
 Done!
@@ -127,4 +125,10 @@ _Remark:_
 After activation of the Pod this may be a good time to do _another_ export of your settings. The resulting settings file will then hold the current state of your Pod. This way you can reimport your settings safely when needed without [loosing you currently active Pod](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#can-i-import-my-settings-file-when-on-an-active-pod).
 
 # Note on updating your current version 0.4 installation
-Once you are running the release version 0.4 and would like to install a version update you can do an 'inplace' update: Exit the application and run the .APK installer for the newer version to update. The application will restart when done.
+Once you are running the release version 0.4 and would like to install a version update you can do an 'inplace' update: 
+
+* Make sure you build the .APK installer with the same signing key used to sign your current installation.
+* Export your current settings, just in case.
+* Exit the application and run the .APK installer for the newer version to update. 
+
+The application will restart when done.
