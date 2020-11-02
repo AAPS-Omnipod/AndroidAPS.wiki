@@ -33,7 +33,7 @@ For detailed instructions, please read on...
 ### You will need to update Android Studio to version 4.1.
 
 ##### WARNING: 
-* Do ***not*** update Gradle when Android Studio suggest to do so.
+* Do ***not*** update Gradle when Android Studio suggest to do so (Gradle will be automatically updated when needed).
 * Verify the Android SDK 9.0 (Pie) is installed and selected.
 
 ##### GETTING the code:
