@@ -24,7 +24,7 @@ You can not select Omnipod for pump.
   "Android/data/info.nightscout.androidaps/files"
 
   The "_engineering_mode_" file (note: no file extension) can be just any file.
-  Hint: copy/rename an existing logfile to "_engineering_mode_".
+  Hint: Make a copy of an existing logfile and rename it to "_engineering_mode_".
   Make sure to restart AndroidAPS for it to find the file and go into "developer mode".
 
 ### Location of the settings file.
