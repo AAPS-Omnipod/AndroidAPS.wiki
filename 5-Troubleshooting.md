@@ -11,9 +11,9 @@ From Android Studio:
 * Make sure "Gradle" is done syncing and indexing after opening the project and pulling from GitHub
 * Execute a _Build->Clean Project_ before doing a _Rebuild Project_
 
-### Can not select Omnipod for pump.
+### Can not select Omnipod for pump
 
-You may also get the following message: "_running dev version. Closed loop is disabled_"
+You may also get the following message: "**_running dev version. Closed loop is disabled_**"
 
 * Make sure AndroidAPS is running in "_developer mode_" by placing a file named "_engineering_mode_" at the location where logfiles are stored:
   "Android/data/info.nightscout.androidaps/files"
