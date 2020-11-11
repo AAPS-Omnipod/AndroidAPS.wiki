@@ -22,4 +22,4 @@ If you think we forgot any FAQs, or if you have any improvements for this page, 
 
 For more technical usage and troubleshooting information, see
 
-[Known-problems-and-solutions](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions)
+[Troubleshooting](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Troubleshooting)
