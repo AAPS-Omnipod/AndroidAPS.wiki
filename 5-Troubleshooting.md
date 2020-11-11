@@ -12,10 +12,10 @@ From Android Studio:
 * Execute a _Build->Clean Project_ before doing a _Rebuild Project_
 
 ### Can not select Omnipod for pump
-AndroidAPS is not running in "developer mode" (see below)
+AndroidAPS is not running in "**developer mode**" (see below)
 
 ### Alert: _Running dev version. Closed loop is disabled_
-AndroidAPS is not running in "developer mode".
+AndroidAPS is not running in "**developer mode**".
 
 AAPS shows the following message: "running dev version. Closed loop is disabled".
 You can not select Omnipod for pump.
