@@ -81,7 +81,7 @@ As a result your battery may drain faster but it is a good way to find out if ba
 
 The way battery savings is implemented greatly depends on the phone's brand, model and/or OS version. Because of this it is almost impossible to give instructions to properly set battery savings for your setup. Experiment on what settings work best for you.
 
-### Pump unreachable alerts.
+### Pump unreachable.
 Make sure your phone stays in Bluetooth reach from RileyLink (RL). Depending on the phone, RL and the environment Bluetooth range may vary from a few meters to up-to 30 meters. When the phone looses the connection with RL it tries to reconnect. Especially when this takes longer then a few minutes AAPS may fail to restore the connection. To reconnect, exit AAPS through the "..." menu and restart.
 
 (see also [battery savings](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#how-to-configure-battery-savings))
@@ -90,6 +90,8 @@ Make sure your phone stays in Bluetooth reach from RileyLink (RL). Depending on 
 Your phone may be suspending AAPS services or even Bluetooth causing it to loose connection to RL.
 
 (see [battery savings](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#how-to-configure-battery-savings))
+
+Make sure pump unreachable alerts are configured to **120 minutes** by going to the top right-hand side three-dot menu, selecting _Preferences->Local Alerts->Pump unreachable threshold [min]_.
 
 ### AAPS is connected, but can not communicate with the pump.
 Try one of the following: 
