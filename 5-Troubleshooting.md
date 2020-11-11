@@ -44,6 +44,10 @@ In addition to your preference settings and Objectives the settings file also st
 * When you are on an active Pod you can import settings that were saved after Pod was activated.
 Use this when you need to uninstall and then reinstall AndroidAPS.
 
+    > _Remark (unsupported: request for help on our Discord channel)_:
+    > _Provided the settings files are unencrypted, there are options to "hack" your current Pod state into an older settings file by replacing all JSON "AAPS.Omnipod" content attributes._
+  
+
 ### Logfiles
 The AAPS logfiles are located on your phone in the directory "Android/data.info.nightscout.androidaps/files".
 
