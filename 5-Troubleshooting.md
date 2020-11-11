@@ -21,11 +21,10 @@ AAPS shows the following message: "running dev version. Closed loop is disabled"
 You can not select Omnipod for pump.
 
 * Make sure AndroidAPS is running in "developer mode" by placing a file named "**_engineering_mode_**" at the location where logfiles are stored:
-  "Android/data/info.nightscout.androidaps/files"
+  "Android/data/info.nightscout.androidaps/files". Any file will do as long as it is properly named.
 
-  The "_engineering_mode_" file can be just any file.
-  Hint: Make a copy of an existing logfile and rename it to "_engineering_mode_" (note: no file extension!).
-  Make sure to restart AndroidAPS for it to find the file and go into "developer mode".
+    >Hint: Make a copy of an existing logfile and rename it to "_engineering_mode_" (note: no file extension!).
+    >Make sure to restart AndroidAPS for it to find the file and go into "developer mode".
 
 ### Location of the settings file.
 Settings files will be stored on your phone's internal storage in the directory "AAPS".
