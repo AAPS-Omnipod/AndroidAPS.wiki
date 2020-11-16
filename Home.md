@@ -30,7 +30,9 @@ Use the invite link below to join this channel:
 For details on installing AndroidAPS on your phone see the [setup instructions](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/2-Setup-Instructions)
 
 ## Known 'major' issues and workarounds
-* Sometimes AAPS will loose connection to the RileyLink, although the connection indication light on your RileyLink could still be green. To reconnect, please exit the application through "..." menu and reopen AAPS.
+* Sometimes AAPS will loose connection to the RileyLink, although the connection indication light on your RileyLink could still be green. To reconnect, please exit the application through the "..." menu and reopen AAPS.
+* We recommend users to switch the Nightscout client to "_upload only (Disable sync)_" (NS->Advanced Settings)
+There are indications that not doing so can increase the risk on Pod failure due to #49 errors.
 
 For more also see the technical [FAQ wiki page](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/1-FAQ)
 
