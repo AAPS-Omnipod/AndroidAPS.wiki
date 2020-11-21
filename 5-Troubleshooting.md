@@ -98,7 +98,7 @@ Try one of the following:
 2. Restart the phone.
 3. Reset RileyLink (by switching it on/off).
 
-Sometimes AAPS says it is connected but is unable to communicate with the pump. When restarting AAPS or the phone does not resolve the problem,  "resetting" your RileyLink by switching it "off" and "on" may restores communication.
+Sometimes AAPS reports is connected but is unable to communicate with the pump. When restarting AAPS or the phone does not resolve the problem,  "resetting" your RileyLink by switching it "off" and "on" may restores communication.
 
 ### AAPS is not getting BG values from xDrip.
 * This can be caused by Nightscout issues.
