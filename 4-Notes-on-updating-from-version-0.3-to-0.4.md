@@ -95,7 +95,7 @@ _Only in case you are already running the release version 0.4_ and need to updat
 * Install the version 0.4 .APK file.
 * You can import your version 0.3 settings, taking your objectives and most of your settings (but not all). You will get a warning on importing old-format settings, that's ok.
 * Activate Omnipod for pump.
-(make sure you have the [engineering_mode file](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Known-problems-and-solutions#can-not-select-omnipod-for-pump) in place)
+(make sure you have the [engineering_mode file](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Dev_branch.html#development-branch) in place)
 * Check your sensor source.
 * Check and update AAPS preferences.
 * Check and activate a profile.
