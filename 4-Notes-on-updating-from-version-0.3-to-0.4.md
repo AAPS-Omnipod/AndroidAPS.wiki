@@ -16,7 +16,7 @@ We need thorough testing as much as possible so we encourage you all to test, pl
 ## Building the .APK:
 For details setting up Android Studio and building see [Building the APK — AndroidAPS 2.7 documentation](https://androidaps.readthedocs.io/en/latest/EN/Installing-AndroidAPS/Building-APK.html)
 
-Instruction below are specific for building AndroidAPS 2.7.0-Omnipod-0.4.0 from the **omnipod_eros** branch at https://github.com/AAPS-Omnipod/AndroidAPS.git
+Instruction below are specific for building AndroidAPS 2.7.1-dev-omnipod from the **omnipod_eros_dev** branch at https://github.com/AAPS-Omnipod/AndroidAPS.git
 
 _This document assumes the user is familiar with building AndroidAPS and has setup a PC running Android Studio and created a key store for building .apk installer files. Please read AndroidAPS documentation for details._
 
@@ -55,10 +55,10 @@ If so, choose "update".
 * Open Android Studio (AS) 
 * Make sure the active branch is _omnipod_eros_ branch
 
- This is the default branch. Look at the right-bottom corner of the Android Studio Window. It should say "omnipod_eros"
+ This is the default branch. Look at the right-bottom corner of the Android Studio Window. It will say "omnipod_eros"
 
-      _Optional_: When needed you can select an alternate branch by going through the VCS menu from VCS->Git->Branches,
-      then under Remote Branches select omnipod_eros (or alternatively open the menu at the lower right corner of the AS window).
+      You can select an alternate branch by going through the VCS menu from VCS->Git->Branches,
+      then under Remote Branches select omnipod_eros_dev (or alternatively open the menu at the lower right corner of the AS window).
 
 * From the AS menu, select "View->Tools Windows->version control".
 * On the version control window (lower-left) select "Log" and verify you are seeing the latest commits.
