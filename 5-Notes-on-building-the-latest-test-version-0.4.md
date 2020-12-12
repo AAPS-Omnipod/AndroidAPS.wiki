@@ -90,7 +90,7 @@ You are now ready to move your newly build .APK installer files to your phone fo
 ## Preparations for installation:
 _Only in case you are already running the release version 0.4_ and need to update to a newer version you may choose to do an update install (Please see the note at the end of this document). Otherwise carefully follow the instructions below:
 
-* De-activate your Pod. You can not take an active Pod from 0.3 to 0.4.
+* De-activate your Pod. You can not take an active Pod from 0.3 or early 0.4 test versions to current version 0.4.
 * Export your settings now and store a copy of it in a save place.
 * Uninstall version 0.3 and restart your phone.
 
