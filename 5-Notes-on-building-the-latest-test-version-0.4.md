@@ -32,7 +32,7 @@ For detailed instructions, please read on...
 
 ### You need Android Studio version 4.1.
 
-Please check your Android Studio version.
+Please check your Android Studio version and update if you are running an earlier version of Android Studio
 
 ##### WARNING: 
 * Do ***not*** update Gradle when Android Studio suggest to do so (Gradle will be automatically updated when needed).
