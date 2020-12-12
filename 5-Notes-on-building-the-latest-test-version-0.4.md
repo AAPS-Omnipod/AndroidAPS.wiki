@@ -44,14 +44,15 @@ Best to re-clone form GitHub to a _new directory_ from https://github.com/AAPS-O
 * Open a new project and select "Get from version control".
 * Select "Git", enter the cloning URL and a new empty destination directory
 
-      Wait for Gradle to sync (this may take a while - be patient)
-      Android Studio may inform you on plugin updates being available: **ignore for now!**
+   Wait for Gradle to sync (this may take a while - be patient)
+   Android Studio may inform you on plugin updates being available: **ignore for now!**
 
 * When Gradle is done syncing, you may have a message on "Outdated Bundled Kotlin Compiler":
 If so, choose "update".
 
       After updating close Androids Studio and then re-open.
-      Gradle will start resyncing the projects. Wait until it is finished. This may take a while - be patient and wait until it says it is done...
+      Gradle will start resyncing the projects. Wait until it is finished.
+      This may take a while - be patient and wait until it says it is done...
 
 ### Checking the latest commit:
 * Open Android Studio (AS) 
