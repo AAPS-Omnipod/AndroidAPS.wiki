@@ -55,10 +55,11 @@ If so, choose "update".
       This may take a while - be patient and wait until it says it is done...
 
 ### Checking the latest commit:
-* Open Android Studio (AS) 
-* Make sure the active branch is **omnipod_eros_dev** branch
+* Open Android Studio (AS)
 
- This is the default branch. Look at the right-bottom corner of the Android Studio Window (It will say "omnipod_eros" which is the default)
+      Important:
+      Make sure you are on the correct branch!
+      Look at the right-bottom corner of the Android Studio Window (It will probably say "omnipod_eros" which is the default)
 
 You can now select an alternate branch by going through the VCS menu from VCS->Git->Branches,
 then under Remote Branches select **omnipod_eros_dev** (or alternatively open the menu at the lower right corner of the AS window).
