@@ -30,7 +30,9 @@ For building you need to go through the following steps:
 
 For detailed instructions, please read on...
 
-### You will need to update Android Studio to version 4.1.
+### You need Android Studio version 4.1.
+
+Please check your Android Studio version.
 
 ##### WARNING: 
 * Do ***not*** update Gradle when Android Studio suggest to do so (Gradle will be automatically updated when needed).
