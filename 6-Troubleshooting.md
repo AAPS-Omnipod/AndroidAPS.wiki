@@ -55,7 +55,7 @@ You now have 2 choices:
 You are done!
 
 * **Reinstall a new version**
-1) Uninstall AAPS.
+1) Uninstall AAPS (make sure to export settings first!).
 2) Install the new version.
 3) Make sure to place the [**engineering_mode**](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/6-Troubleshooting#alert-running-dev-version-closed-loop-is-disabled) file (see above) and configure the phones battery savings.
 4) In AndroidAPS set your master password.
