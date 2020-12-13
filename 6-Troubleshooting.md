@@ -34,6 +34,36 @@ Optionally you can disable encryption of the settings files from the Maintenance
 
 **WARNING**: Make sure not to loose your password as without it you will not be able to import an encrypted settings file!
 
+### Can I upgrade when on an active Pod?
+
+Upgrading when on an active Pod is possible but there is a small risk you loose the Pod. That is is why we recommend upgrading when the Pod is about to expire i.e. before activating a new Pod.
+
+To minimize the risk on Pod failures when upgrade with an active Pod go about as follows:
+1) Suspend the Pod using the SUSPEND button on the POD tab.
+   This ensures AAPS cannot make any more changes to the state of the pod.
+2) Export your settings.
+   This ensures the pod state is captured in your settings file.
+
+**Make sure you have the master password** as set in AndroidAPS or you will not be able to import your settings later!
+
+You now have 2 choices:
+
+* Do an **"inplace update"** of your existing installation (only when updating to a next version)
+1) Install the updated version.
+2) Un-suspend the Pod using the "Resume-delivery" button on the POD tab
+
+You are done!
+
+* **Reinstall a new version**
+1) Uninstall AAPS.
+2) Install the new version.
+3) Make sure to place the **engineering_mode** file (see above) and configure the phones battery savings.
+4) In AndroidAPS set your master password.
+5) Import your settings.
+6) Un-suspend the Pod using the "Resume-delivery" button on the POD tab
+
+You are done!
+
 ### Can I import my settings file when on an active Pod?
 No! You may loose your Pod unless...
 
