@@ -110,6 +110,8 @@ As a result your battery may drain faster but it is a good way to find out if ba
 
 The way battery savings is implemented greatly depends on the phone's brand, model and/or OS version. Because of this it is almost impossible to give instructions to properly set battery savings for your setup. Experiment on what settings work best for you.
 
+For additional information, see also [Don't kill my app](https://dontkillmyapp.com/)
+
 ### Pump unreachable.
 Make sure your phone stays in Bluetooth reach from RileyLink (RL). Depending on the phone, RL and the environment Bluetooth range may vary from a few meters to up-to 30 meters. When the phone looses the connection with RL it tries to reconnect. Especially when this takes longer then a few minutes AAPS may fail to restore the connection. To reconnect, exit AAPS through the "..." menu and restart.
 
