@@ -57,7 +57,7 @@ You are done!
 * **Reinstall a new version**
 1) Uninstall AAPS.
 2) Install the new version.
-3) Make sure to place the **engineering_mode** file (see above) and configure the phones battery savings.
+3) Make sure to place the **engineering_mode**(https://github.com/AAPS-Omnipod/AndroidAPS/wiki/6-Troubleshooting#alert-running-dev-version-closed-loop-is-disabled) file (see above) and configure the phones battery savings.
 4) In AndroidAPS set your master password.
 5) Import your settings.
 6) Un-suspend the Pod using the "Resume-delivery" button on the POD tab
