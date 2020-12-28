@@ -1,7 +1,7 @@
 
 ## Prerequisites
 
-* You will need a 433MHz RileyLink (RL)
+* You will need a 433MHz RileyLink (RL) or compatible device.
 * Do not pair RileyLink with your Phone. If you paired your RileyLink, then AndroidAPS won't be able to find it in configuration.
 * Check that you have any BT watchdogs disabled (for AndroidAPS, xDrip+ and any application that uses BT)
 * Disable Power Management for AndroidAPS, for BlueTooth (if your phone has it). If your phone doesn't allow disabling Power Managment, you might have problems running the driver. See also: [Troubleshooting, configuring battery savings](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/6-Troubleshooting#configuring-battery-savings)
