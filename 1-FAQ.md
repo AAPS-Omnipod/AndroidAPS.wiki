@@ -21,5 +21,4 @@ It is recommended that pump unreachable alerts be configured to **120 minutes** 
 If you think we forgot any FAQs, or if you have any improvements for this page, please report on our Discord channel and we'll update it.
 
 For more technical usage and troubleshooting information, see
-
-[Troubleshooting](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/5-Troubleshooting)
+[**Troubleshooting**](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/6-Troubleshooting)
