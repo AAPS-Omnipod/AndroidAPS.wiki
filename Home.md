@@ -4,7 +4,7 @@ Use of the AndroidAPS for Omnipod (referred throughout these pages as AAPS, AAPS
 
 ## Current test release
 
-The latest released version 0.4 (based on AAPS 2.7), which can be found at https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.4. Please review the [notes on updating from 0.3 to 0.4](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/4-Notes-on-updating-from-version-0.3-to-0.4) if you're installing or upgrading from 0.3 or an earlier 0.4 development versions.
+~~The latest released version 0.4 (based on AAPS 2.7), which can be found at https://github.com/AAPS-Omnipod/AndroidAPS/releases/tag/EROS_0.4. Please review the [notes on updating from 0.3 to 0.4](https://github.com/AAPS-Omnipod/AndroidAPS/wiki/4-Notes-on-updating-from-version-0.3-to-0.4) if you're installing or upgrading from 0.3 or an earlier 0.4 development versions.~~
 
 **We recommend building the most recent test version for 0.4 (based on AAPS 2.8)** from the [omnipod_eros_dev branch](https://github.com/AAPS-Omnipod/AndroidAPS).
 
