@@ -141,6 +141,25 @@ Sometimes AAPS reports is connected but is unable to communicate with the pump. 
 * You specific phone Brand/model/OS may be having BT issues causing problems to connect both RL and your sensor source.
   Check if your phone is on the list of phone that have been tested to work for other users (see wiki home page)
 
+### Can I switch to another "RileyLink" or compatible device when on an active Pod?
+Yes you can. To switch go about as follows:
+
+1. Suspend the Pod from the POD tab (just to be on the safe side...).
+
+From the OmniPod Plugin preferences menu:
+
+2. Select "RileyLink and "REMOVE" the current selected RileyLink.
+3. Switch on the new RL device power.
+4. Select "SCAN" and wait until the new device shows up.
+5. Select the new device.
+
+Go back to the POD tab and check/wait until "RileyLink" status shows "Connected".
+
+6. Once connected you can "RESUME DELIVERY".
+
+In case of any problems just re-select the original RileyLink by redoing the sequence starting from (2)
+As always: no guarantee. Things can happen. If you do not want or can take the risk of loosing the Pod, best to wait until it is about to expire!
+
 ### My problem is not listed here.
 * Join our the Discord channel and ask for help.
 * Report your issue on GitHub
